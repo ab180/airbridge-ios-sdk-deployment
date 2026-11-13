@@ -29,8 +29,8 @@ let package = Package(
         ),
         .binaryTarget(
         name: "Airbridge",
-        url: "https://sdk-download.airbridge.io/airbridge-ios-sdk/4.12.0/Airbridge.zip",
-        checksum: "e19d6d5fb58d8916b782448e147ed92d835aff216455fc4b5e62497172d20a0c"
+        url: "https://sdk-download.airbridge.io/airbridge-ios-sdk/4.13.0/Airbridge.zip",
+        checksum: "880f61345f3527e436f8e8e309d335bfb67a6f13e49fea1da40168bbfdc9deb1"
     ),
     ]
 )
